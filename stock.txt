@@ -1,0 +1,4 @@
+A001;10;25;15.50;Distribuidora del Sur
+A002;15;8;20.00;Comercial Tacna
+A003;20;12;8.50;Importaciones SAC
+A004;5;15;50.00;Distribuidora del Sur
